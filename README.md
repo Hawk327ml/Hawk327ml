@@ -6,10 +6,10 @@ Multimedia Computing student @ University Putra Malaysia.
 
 ## Selected work
 
-- [Rosemary Care Notebook](https://rosemary-care-notebook.web.app) — product profile site (Firebase)
-- [AAPL Stock Prediction](https://github.com/Hawk327ml/Traffic-Accident-Data-Analysis) — Ridge / Jupyter (notebook metrics canonical)
-- [WeChat Attendance Converter](https://github.com/Hawk327ml/wechat-attendance-converter) — attendance data pipeline
-- [Esports Team Management](https://github.com/Hawk327ml/esports-team-management) — team ops tooling
+- [Rosemary Care Notebook](https://rosemary-care-notebook.web.app) — Firebase product profile site
+- [AAPL Stock Prediction](https://github.com/Hawk327ml/AAPL-Stock-Prediction) — Ridge regression / Jupyter (notebook metrics canonical)
+- [Tempe Traffic Crash EDA](https://github.com/Hawk327ml/Tempe-Traffic-Crash-EDA) — crash data cleaning & EDA
+- [WeChat Attendance Automation](https://github.com/Hawk327ml/wechat-attendance-converter) — enterprise WeChat attendance reports
+- [Esports Team Management](https://github.com/Hawk327ml/esports-team-management) — JavaFX + MySQL
 
 Focus: ship demos, reproducible analysis, and tools that save time.
-
