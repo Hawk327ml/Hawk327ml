@@ -8,7 +8,7 @@ Multimedia Computing student @ University Putra Malaysia.
 
 - [Rosemary Care Notebook](https://rosemary-care-notebook.web.app) — Firebase product profile site
 - [AAPL Stock Prediction](https://github.com/Hawk327ml/AAPL-Stock-Prediction) — Ridge regression / Jupyter (notebook metrics canonical)
-- [Tempe Traffic Crash EDA](https://github.com/Hawk327ml/Tempe-Traffic-Crash-EDA) — crash data cleaning & EDA
+- [Tempe Traffic Crash EDA](https://github.com/Hawk327ml/Traffic-Accident-Data-Analysis) — crash data cleaning & EDA
 - [WeChat Attendance Automation](https://github.com/Hawk327ml/wechat-attendance-converter) — enterprise WeChat attendance reports
 - [Esports Team Management](https://github.com/Hawk327ml/esports-team-management) — JavaFX + MySQL
 
