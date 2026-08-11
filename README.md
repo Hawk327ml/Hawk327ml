@@ -7,8 +7,9 @@ Multimedia Computing student @ University Putra Malaysia.
 ## Selected work
 
 - [Rosemary Care Notebook](https://rosemary-care-notebook.web.app) — product profile site (Firebase)
-- [Traffic Accident Data Analysis](https://github.com/Hawk327ml/Traffic-Accident-Data-Analysis) — Python / Jupyter
+- [AAPL Stock Prediction](https://github.com/Hawk327ml/Traffic-Accident-Data-Analysis) — Ridge / Jupyter (notebook metrics canonical)
 - [WeChat Attendance Converter](https://github.com/Hawk327ml/wechat-attendance-converter) — attendance data pipeline
 - [Esports Team Management](https://github.com/Hawk327ml/esports-team-management) — team ops tooling
 
 Focus: ship demos, reproducible analysis, and tools that save time.
+
