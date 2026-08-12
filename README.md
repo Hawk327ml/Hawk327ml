@@ -12,8 +12,8 @@ Multimedia Computing @ Universiti Putra Malaysia (UPM).
 | Project | What | Link |
 |---------|------|------|
 | **Orb Courier** | Three.js 小星球送货小游戏 | [Play](https://hawk327ml.github.io/play/) |
-| **FocusSpace** | 3D 书房：物件模式 / 日夜 / 番茄钟 | [Live](https://hawk327ml.github.io/focusspace-3d/) |
-| **Luna Dining** | 3D 选桌 + 预订（localStorage） | [Live](https://hawk327ml.github.io/luna-dining-3d/) |
+| **FocusSpace** | 3D 书房：物件模式 / 日夜 / 番茄钟 | [Live](https://focusspace-3d.web.app) |
+| **Luna Dining** | 3D 选桌 + 预订（localStorage） | [Live](https://luna-dining-3d.web.app) |
 | **Rosemary** | 阳台迷迭香护理站（Firebase） | [Live](https://rosemary-care-notebook.web.app) |
 | **AAPL Forecast** | 次日 Adj Close · Ridge（Notebook 口径） | [Live](https://aapl-stock-prediction-3scusseltfmnzjcthk2lp8.streamlit.app/) · [Repo](https://github.com/Hawk327ml/AAPL-Stock-Prediction) |
 
